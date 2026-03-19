@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/output.css" rel="stylesheet">
+    <!-- <link rel="stylesheet" href="src/input.css"> -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+
+    <title>linennStore</title>
+    <style>
+        .font-amiri {
+            font-family: 'Amiri', serif;
+        }
+
+        .font-cairo {
+            font-family: 'Cairo', sans-serif;
+        }
+    </style>
+</head>
+
+
+<body class="">
+    <div id="root">
+        <div class="min-h-screen">
+            <!-- <nav id="navbar"
+                class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-6 md:px-12 bg-transparent">
+                <div class="max-w-7xl mx-auto flex items-center justify-between">
+
+                    <div class="flex-1">
+                        <a href="#collections"
+                            class="text-linenn-black hover:text-linenn-gold transition-colors ">Collections</a>
+                    </div>
+                    <div class="flex-1 justify-self-end text-center">
+                        <a href="#" class="font-playfair text-2xl md:text-3xl text-linenn-black">
+                            <img src="./img/basma2-01.png" alt="LINENN Logo" class="" /></a>
+                    </div>
+                    <div class="flex-1 flex justify-end space-x-6">
+                        <a href="#about" class="text-linenn-black hover:text-linenn-gold transition-colors">About</a>
+                        <a href="#contact"
+                            class="text-linenn-black hover:text-linenn-gold transition-colors">Contact</a>
+                    </div>
+                </div>
+            </nav> -->
+            <nav id="navbar"
+                class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-6 md:px-12 bg-transparent">
+                <div class="max-w-7xl mx-auto flex items-center justify-between relative">
+
+                    <div class="flex-1 flex items-center justify-start space-x-6">
+                        <a href="#collections" class="nav-link text-white  hover:text-linenn-gold transition-colors">
+                            Collections
+                        </a>
+                    </div>
+
+                    <div class="flex-1 flex justify-center">
+                        <img id="logo" src="./img/lineenLogo2.png" alt="LINENN Logo" class="h-10 w-auto " />
+                    </div>
+
+                    <div class="flex-1 flex items-center justify-end space-x-6">
+                        <a href="#about" class="nav-link text-white  hover:text-linenn-gold transition-colors">About</a>
+                        <a href="#contact"
+                            class="nav-link text-white  hover:text-linenn-gold transition-colors">Contact</a>
+                    </div>
+                </div>
+            </nav>
+            <!-- ترجيع -->
+            <!-- <section class="relative min-h-screen flex items-center justify-center overflow-hidden light-bg">
+                <video class="hero" src="./img/heroSection.mp4" muted="" autoplay="" loop=""></video>
+                <div class="absolute inset-0 bg-linenn-beige/30"></div>
+                <div class="relative z-10 text-center px-6 max-w-4xl mx-auto animate-fade-in">
+                    <h1 class="font-playfair text-4xl md:text-6xl lg:text-7xl mb-4 text-linenn-black">LINENN</h1>
+                    <p class="text-xl md:text-2xl mb-6 text-linenn-black/80 font-light">Designed in Gaza, Worn by the
+                        World</p>
+                    <p class="text-xl md:text-2xl mb-10 text-linenn-black/70 font-cairo">صُمم في غزة ، ليُلبسَ في
+                        العالم</p>
+                    <div class="mt-8">
+                        <a href="#collections"
+                            class="inline-block px-8 py-3 border border-linenn-black text-linenn-black hover:bg-linenn-black hover:text-white transition-colors duration-300">Explore
+                            Collections</a>
+                    </div>
+
+                </div>
+            </section> -->
+            <!-- <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+                <video class="absolute w-full h-full object-cover" src="./img/heroSection.mp4" muted autoplay
+                    loop></video>
+
+                <div class="absolute inset-0 bg-black/40 backdrop-blur-sm"></div>
+
+                <div class="relative z-10 text-center px-6 max-w-4xl mx-auto animate-fade-in">
+                    <h1 class="font-playfair text-5xl md:text-6xl lg:text-7xl mb-4 text-white tracking-wide">LINENN</h1>
+                    <p class="text-lg md:text-xl mb-4 text-white/90 italic">Crafted in Gaza, Embraced by the World</p>
+                    <p class="text-lg md:text-xl mb-8 text-white/80 font-cairo">نُسِجت في غزة، واحتضنها العالم</p>
+
+                    <div class="mt-6">
+                        <a href="#collections"
+                            class="inline-block px-8 py-3 rounded-xl bg-white/10 text-white border border-white/70 hover:bg-white hover:text-black transition-all duration-300 backdrop-blur-md shadow-md">
+                            Discover the Line
+                        </a>
+                    </div>
+                </div>
+            </section> -->
+
+            <!-- <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+
+                <video class="absolute top-0 left-0 w-full h-full object-cover" src="./img/heroSection.mp4" autoplay
+                    muted loop playsinline></video>
+
+                <div class="absolute inset-0 bg-gradient-to-b from-linenn-beige/60 to-white/10 backdrop-blur-sm"></div>
+
+                <div class="relative z-10 text-center px-6 max-w-3xl animate-fade-up">
+                    <h1 class="font-playfair text-5xl md:text-7xl text-linenn-black drop-shadow-lg mb-6">
+                        LINENN
+                    </h1>
+                    <p class="text-2xl md:text-3xl text-linenn-black/80 mb-4 font-light drop-shadow">
+                        Designed in Gaza, Worn by the World
+                    </p>
+                    <p class="text-2xl md:text-3xl text-linenn-black/70 font-cairo mb-10">
+                        صُمم في غزة ، ليُلبسَ في العالم
+                    </p>
+                    <a href="#collections"
+                        class="inline-block px-10 py-4 bg-transparent border-2 border-linenn-black text-linenn-black hover:bg-linenn-black hover:text-white shadow-lg transition-all duration-300 hover:scale-105">
+                        Explore Collections
+                    </a>
+                </div>
+
+            </section> -->
+
+            <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+                <!-- الفيديو الخلفي -->
+                <video class="absolute w-full h-full object-cover" src="./img/heroSection.mp4" muted autoplay
+                    loop></video>
+
+                <!-- طبقة تمويه شفافة -->
+                <div class="absolute inset-0 bg-black/30 backdrop-blur-sm"></div>
+
+                <!-- المحتوى -->
+                <div class="relative z-10 text-center px-6 max-w-3xl mx-auto animate-fade-in">
+                    <h1 class="font-playfair text-6xl md:text-7xl text-white tracking-wider mb-6 uppercase">LINENN</h1>
+
+                    <p class="text-white text-xl md:text-2xl font-light italic mb-4 tracking-wide">
+                        Designed for Grace
+                    </p>
+
+                    <p class="text-white/80 text-lg md:text-xl font-cairo mb-10">
+                        صُنعت برقيّ، لتُلبس بفخر
+                    </p>
+
+                    <a href="#collections"
+                        class="inline-block px-10 py-2 border border-white text-white rounded-full hover:bg-white hover:text-black transition duration-300 text-sm tracking-widest uppercase">
+                        Explore Collection
+                    </a>
+                </div>
+            </section>
+
+            <section id="about" class="py-24 bg-linenn-beige/20">
+                <div class="max-w-5xl mx-auto px-6 md:px-10">
+                    <div class="text-center mb-16">
+                        <h2 class="font-playfair text-3xl md:text-4xl mb-4">About Linenn</h2>
+                        <div class="w-24 h-0.5 bg-linenn-gold mx-auto"></div>
+                    </div>
+                    <div class="flex flex-col md:flex-row items-center gap-12">
+                        <div class="md:w-1/2">
+                            <p class="text-lg leading-relaxed mb-6">Born in the heart of Gaza,
+                                <span class="font-playfair italic">Linenn</span> celebrates the timeless elegance of
+                                traditional abaya design while embracing modern aesthetics.
+                            </p>
+                            <p class="text-lg leading-relaxed mb-6">Each piece is meticulously crafted with premium
+                                fabrics and an unwavering attention to detail, embodying our commitment to quality and
+                                artistry.
+                            </p>
+                            <p class="text-lg leading-relaxed">From Gaza to the world, we bring you garments that honor
+                                tradition while embracing contemporary elegance — a testament to the resilience,
+                                creativity, and enduring spirit of Palestinian craftsmanship.</p>
+                        </div>
+                        <div class="md:w-1/2">
+                            <div class="relative">
+                                <div class="absolute -inset-4 border border-linenn-gold"></div>
+                                <img src="./img/basmaAbaia.jpg" alt="Linenn fabric texture"
+                                    class="w-full h-auto relative z-10">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center mt-16">
+                        <p class="text-linenn-black/80 italic font-light">
+                            <span class="text-linenn-gold">📍</span> Palestine - Gaza
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <section id="collections" class="py-24 bg-white">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="font-playfair text-3xl md:text-4xl mb-4">Our Collections</h2>
+                        <div class="w-24 h-0.5 bg-linenn-gold mx-auto mb-6"></div>
+                        <p class="max-w-2xl mx-auto text-linenn-black/70">Discover our thoughtfully curated
+                            collections, each celebrating different aspects of timeless elegance and modern
+                            sophistication.</p>
+                    </div>
+                    <div class="flex flex-col md:flex-row items-center mb-24 last:mb-0">
+                        <div class="md:w-1/2 p-6 md:p-12">
+                            <h3 class="font-playfair text-2xl md:text-3xl mb-4">Classic Collection</h3>
+                            <div class="w-16 h-0.5 bg-linenn-gold mb-6"></div>
+                            <p class="text-linenn-black/70 leading-relaxed">Timeless silhouettes that honor tradition
+                                while embracing modern sensibilities. Each piece in our Classic Collection features
+                                premium fabrics and meticulous craftsmanship for enduring elegance.</p>
+                        </div>
+                        <div class="md:w-1/2">
+                            <img src="./img/basmaAbaia.jpg" alt="Classic Collection" class="w-full h-auto object-cover">
+                        </div>
+                    </div>
+                    <div class="flex flex-col md:flex-row-reverse items-center mb-24 last:mb-0">
+                        <div class="md:w-1/2 p-6 md:p-12">
+                            <h3 class="font-playfair text-2xl md:text-3xl mb-4">Modern Elegance</h3>
+                            <div class="w-16 h-0.5 bg-linenn-gold mb-6"></div>
+                            <p class="text-linenn-black/70 leading-relaxed">Bold, contemporary designs for the
+                                confident woman. Our Modern Elegance collection pushes boundaries with innovative cuts
+                                and unexpected details, perfect for those who appreciate avant-garde aesthetics.</p>
+                        </div>
+                        <div class="md:w-1/2">
+                            <!-- <img src="./img/collection8.jpg" alt="Modern Elegance" class="w-full h-auto object-cover"> -->
+                            <video class="h-[80vh]" src="./img/video2.mp4" muted autoplay loop playsinline></video>
+
+                        </div>
+                    </div>
+                    <div class="flex flex-col md:flex-row items-center mb-24 last:mb-0">
+                        <div class="md:w-1/2 p-6 md:p-12">
+                            <h3 class="font-playfair text-2xl md:text-3xl mb-4">Special Editions</h3>
+                            <div class="w-16 h-0.5 bg-linenn-gold mb-6"></div>
+                            <p class="text-linenn-black/70 leading-relaxed">Limited-run pieces featuring exclusive
+                                embellishments and rare fabrics. Our Special Editions collection represents the pinnacle
+                                of artisanal craftsmanship, designed for life's most cherished moments.</p>
+                        </div>
+                        <div class=" md:w-1/2">
+                            <img src="./img/basmaAbaia3.jpg" alt="Special Editions" class="w-full h-auto object-cover">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-24 px-6">
+                <div class="max-w-7xl mx-auto">
+                    <div class="text-center mb-16">
+                        <h2 class="font-playfair text-3xl md:text-4xl mb-4">Our Latest Pieces</h2>
+                        <div class="w-24 h-0.5 bg-linenn-gold mx-auto"></div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-8">
+                        <div class="product-card group flex flex-col justify-between">
+                            <div class="overflow-hidden mb-4">
+                                <img src="./img/basmaAbaia.jpg" alt="Desert Rose"
+                                    class="product-image w-full h-[400px] object-cover object-center transition-transform duration-500 ease-out group-hover:scale-110">
+                            </div>
+                            <h3 class="font-playfair text-xl mb-2">Desert Rose</h3>
+                            <p class="text-linenn-black/70 text-sm mb-3 min-h-[48px]">Soft draping with gold-thread
+                                accents</p>
+                            <p class="text-linenn-gold font-medium">$215</p>
+                        </div>
+                        <div class="product-card group flex flex-col justify-between">
+                            <div class="overflow-hidden mb-4">
+                                <img src="./img/basmaAbaia.jpg" alt="Midnight Bloom"
+                                    class="product-image w-full h-[400px] object-cover object-center transition-transform duration-500 ease-out group-hover:scale-110">
+                            </div>
+                            <h3 class="font-playfair text-xl mb-2">Midnight Bloom</h3>
+                            <p class="text-linenn-black/70 text-sm mb-3 min-h-[48px]">Rich black fabric with subtle
+                                textural
+                                details
+                            </p>
+                            <p class="text-linenn-gold font-medium">$235</p>
+                        </div>
+                        <div class="product-card group flex flex-col justify-between">
+                            <div class="overflow-hidden mb-4">
+                                <img src="./img/basmaAbaia.jpg" alt="Coastal Breeze"
+                                    class="product-image w-full h-[400px] object-cover object-center transition-transform duration-500 ease-out group-hover:scale-110">
+                            </div>
+                            <h3 class="font-playfair text-xl mb-2">Coastal Breeze</h3>
+                            <p class="text-linenn-black/70 text-sm mb-3 min-h-[48px]">Lightweight and airy with modern
+                                cut</p>
+                            <p class="text-linenn-gold font-medium">$175</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-24 bg-linenn-beige/20">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="font-playfair text-3xl md:text-4xl mb-4">Linenn in Motion</h2>
+                        <div class="w-24 h-0.5 bg-linenn-gold mx-auto mb-6"></div>
+                        <p class="max-w-2xl mx-auto text-linenn-black/70">Experience the movement and flow of our
+                            designs in these curated video presentations.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="group">
+                            <div class="relative overflow-hidden rounded-sm shadow-md mb-4">
+                                <img src="./img/basmaAbaia.jpg" alt="Classic Abaya in Motion"
+                                    class="w-full h-[300px] object-cover transition-transform duration-500 group-hover:scale-105">
+                                <div
+                                    class="absolute inset-0 bg-linenn-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                    <div
+                                        class="w-16 h-16 rounded-full bg-linenn-gold/90 flex items-center justify-center">
+                                        <svg data-lov-id="src/components/VideoGallery.tsx:46:20" data-lov-name="svg"
+                                            data-component-path="src/components/VideoGallery.tsx"
+                                            data-component-line="46" data-component-file="VideoGallery.tsx"
+                                            data-component-name="svg"
+                                            data-component-content="%7B%22className%22%3A%22h-6%20w-6%20text-white%22%7D"
+                                            xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none"
+                                            viewBox="0 0 24 24" stroke="currentColor">
+                                            <path data-lov-id="src/components/VideoGallery.tsx:47:22"
+                                                data-lov-name="path"
+                                                data-component-path="src/components/VideoGallery.tsx"
+                                                data-component-line="47" data-component-file="VideoGallery.tsx"
+                                                data-component-name="path" data-component-content="%7B%7D"
+                                                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z">
+                                            </path>
+                                            <path data-lov-id="src/components/VideoGallery.tsx:48:22"
+                                                data-lov-name="path"
+                                                data-component-path="src/components/VideoGallery.tsx"
+                                                data-component-line="48" data-component-file="VideoGallery.tsx"
+                                                data-component-name="path" data-component-content="%7B%7D"
+                                                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="font-playfair text-lg text-center">Classic Abaya in Motion</h3>
+                        </div>
+                        <div class="group">
+                            <div class="relative overflow-hidden rounded-sm shadow-md mb-4">
+                                <img src="./img/basmaAbaia3.jpg" alt="Summer Collection Preview"
+                                    class="w-full h-[300px] object-cover transition-transform duration-500 group-hover:scale-105">
+                                <div
+                                    class="absolute inset-0 bg-linenn-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                    <div
+                                        class="w-16 h-16 rounded-full bg-linenn-gold/90 flex items-center justify-center">
+                                        <svg data-lov-id="src/components/VideoGallery.tsx:46:20" data-lov-name="svg"
+                                            data-component-path="src/components/VideoGallery.tsx"
+                                            data-component-line="46" data-component-file="VideoGallery.tsx"
+                                            data-component-name="svg"
+                                            data-component-content="%7B%22className%22%3A%22h-6%20w-6%20text-white%22%7D"
+                                            xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none"
+                                            viewBox="0 0 24 24" stroke="currentColor">
+                                            <path data-lov-id="src/components/VideoGallery.tsx:47:22"
+                                                data-lov-name="path"
+                                                data-component-path="src/components/VideoGallery.tsx"
+                                                data-component-line="47" data-component-file="VideoGallery.tsx"
+                                                data-component-name="path" data-component-content="%7B%7D"
+                                                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z">
+                                            </path>
+                                            <path data-lov-id="src/components/VideoGallery.tsx:48:22"
+                                                data-lov-name="path"
+                                                data-component-path="src/components/VideoGallery.tsx"
+                                                data-component-line="48" data-component-file="VideoGallery.tsx"
+                                                data-component-name="path" data-component-content="%7B%7D"
+                                                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="font-playfair text-lg text-center">Summer Collection Preview</h3>
+                        </div>
+                        <div class="group">
+                            <div class="relative overflow-hidden rounded-sm shadow-md mb-4">
+                                <img src="./img/basmaAbaia2.jpg" alt="The Making of Linenn"
+                                    class="w-full h-[300px] object-cover transition-transform duration-500 group-hover:scale-105">
+                                <div
+                                    class="absolute inset-0 bg-linenn-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                    <div
+                                        class="w-16 h-16 rounded-full bg-linenn-gold/90 flex items-center justify-center">
+                                        <svg data-lov-id="src/components/VideoGallery.tsx:46:20" data-lov-name="svg"
+                                            data-component-path="src/components/VideoGallery.tsx"
+                                            data-component-line="46" data-component-file="VideoGallery.tsx"
+                                            data-component-name="svg"
+                                            data-component-content="%7B%22className%22%3A%22h-6%20w-6%20text-white%22%7D"
+                                            xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none"
+                                            viewBox="0 0 24 24" stroke="currentColor">
+                                            <path data-lov-id="src/components/VideoGallery.tsx:47:22"
+                                                data-lov-name="path"
+                                                data-component-path="src/components/VideoGallery.tsx"
+                                                data-component-line="47" data-component-file="VideoGallery.tsx"
+                                                data-component-name="path" data-component-content="%7B%7D"
+                                                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z">
+                                            </path>
+                                            <path data-lov-id="src/components/VideoGallery.tsx:48:22"
+                                                data-lov-name="path"
+                                                data-component-path="src/components/VideoGallery.tsx"
+                                                data-component-line="48" data-component-file="VideoGallery.tsx"
+                                                data-component-name="path" data-component-content="%7B%7D"
+                                                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="font-playfair text-lg text-center">The Making of Linenn</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-24 linen-texture">
+                <div class="max-w-4xl mx-auto text-center px-6 relative z-10">
+                    <h2 class="font-playfair text-3xl md:text-4xl mb-6">Ready to Embrace Elegance?</h2>
+                    <p class="text-lg md:text-xl mb-10 text-linenn-black/80 max-w-2xl mx-auto">Our pieces are crafted
+                        to order, ensuring the perfect fit and personalized attention. Connect with us directly to
+                        discuss your preferences.</p>
+                    <div class="bg-white/90 p-8 md:p-12 backdrop-blur-sm shadow-sm inline-block">
+                        <h3 class="font-playfair text-2xl mb-6">Order via Direct Message</h3>
+                        <p class="mb-8 text-linenn-black/80">Available for delivery across all of Gaza</p>
+                        <a href="#contact"
+                            class="inline-block px-8 py-3 bg-linenn-black text-white hover:bg-linenn-gold hover:text-linenn-black transition-colors duration-300">Contact
+                            Us</a>
+                    </div>
+                </div>
+            </section>
+            <footer id="contact" class="bg-linenn-beige/30 py-16">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="flex flex-col md:flex-row justify-between">
+                        <div class="mb-10 md:mb-0">
+                            <h2 class="font-playfair text-3xl mb-4">LINENN</h2>
+                            <p class="text-linenn-black/70 mb-6 max-w-sm">Designed in Gaza, Worn by the World</p>
+                            <p class="text-linenn-black/70 arabic-text max-w-sm">صُمم في غزة ، ليُلبسَ في العالم</p>
+                        </div>
+                        <div class="mb-10 md:mb-0">
+                            <h3 class="font-playfair text-xl mb-4">Quick Links</h3>
+                            <ul class="space-y-2">
+                                <li><a href="#"
+                                        class="text-linenn-black/70 hover:text-linenn-gold transition-colors">Home</a>
+                                </li>
+                                <li>
+                                    <a href="#collections"
+                                        class="text-linenn-black/70 hover:text-linenn-gold transition-colors">Collections</a>
+                                </li>
+                                <li>
+                                    <a href="#about"
+                                        class="text-linenn-black/70 hover:text-linenn-gold transition-colors">About
+                                        Us</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="font-playfair text-xl mb-4">Contact Us</h3>
+                            <ul>
+                                <li class="flex items-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-instagram text-linenn-gold mr-2"
+                                        data-lov-id="src/components/Footer.tsx:33:16" data-lov-name="Instagram"
+                                        data-component-path="src/components/Footer.tsx" data-component-line="33"
+                                        data-component-file="Footer.tsx" data-component-name="Instagram"
+                                        data-component-content="%7B%22className%22%3A%22text-linenn-gold%20mr-2%22%7D">
+                                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                                    </svg>
+                                    <a href="https://www.instagram.com/linenn.line/"
+                                        class="text-linenn-black/70 hover:text-linenn-gold transition-colors">@linenn.line
+                                    </a>
+                                </li>
+                                <li class="flex items-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-mail text-linenn-gold mr-2"
+                                        data-lov-id="src/components/Footer.tsx:37:16" data-lov-name="Mail"
+                                        data-component-path="src/components/Footer.tsx" data-component-line="37"
+                                        data-component-file="Footer.tsx" data-component-name="Mail"
+                                        data-component-content="%7B%22className%22%3A%22text-linenn-gold%20mr-2%22%7D">
+                                        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                    </svg>
+                                    <a href="mailto:contact@linenn.ps"
+                                        class="text-linenn-black/70 hover:text-linenn-gold transition-colors">contact@linenn.ps</a>
+                                </li>
+                                <li class="flex items-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-phone text-linenn-gold mr-2"
+                                        data-lov-id="src/components/Footer.tsx:41:16" data-lov-name="Phone"
+                                        data-component-path="src/components/Footer.tsx" data-component-line="41"
+                                        data-component-file="Footer.tsx" data-component-name="Phone"
+                                        data-component-content="%7B%22className%22%3A%22text-linenn-gold%20mr-2%22%7D">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                        </path>
+                                    </svg>
+                                    <a href="tel:+97059123456"
+                                        class="text-linenn-black/70 hover:text-linenn-gold transition-colors">+970 59
+                                        123 456</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-16 pt-8 border-t border-linenn-black/10 text-center">
+                        <p class="text-linenn-black/60 text-sm">© 2025 Linenn. All rights reserved.</p>
+                        <p class="text-linenn-black/60 text-sm mt-2">Crafted with love in Gaza, Palestine</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+
+
+        const navbar = document.getElementById('navbar');
+        const logo = document.getElementById('logo');
+        const links = document.querySelectorAll(".nav-link");
+
+        window.addEventListener('scroll', () => {
+            const isScrolled = window.scrollY > 50;
+
+            // تعديل خلفية النافبار
+            navbar.classList.toggle('bg-navbar', isScrolled); // كلاس مخصص إن كنت تستخدمه
+            navbar.classList.toggle('bg-white', isScrolled);
+            navbar.classList.toggle('shadow-md', isScrolled);
+
+            // تغيير صورة اللوقو
+            logo.src = isScrolled ? './img/lineenLogo.png' : './img/lineenLogo2.png';
+
+            // تغيير ألوان الروابط
+            links.forEach(link => {
+                link.classList.toggle('text-white', !isScrolled);
+                link.classList.toggle('text-black', isScrolled);
+            });
+        });
+
+    </script>
+
+</body>
+
+</html>
